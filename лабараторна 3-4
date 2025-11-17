@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій сайт</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">My Website</h1>
+
+            <nav class="nav">
+                <ul>
+                    <li><a href="#">Головна</a></li>
+                    <li><a href="#">Про нас</a></li>
+                    <li><a href="#">Послуги</a></li>
+                    <li><a href="#">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="container">
+                <h2>Ваш головний заголовок</h2>
+                <p>Опис або підзаголовок, як у макеті Figma.</p>
+                <button class="btn">Дізнатися більше</button>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2>Наші можливості</h2>
+                
+                <div class="features-grid">
+                    <article class="feature-item">
+                        <img src="img/icon1.png" alt="">
+                        <h3>Пункт 1</h3>
+                        <p>Короткий опис.</p>
+                    </article>
+
+                    <article class="feature-item">
+                        <img src="img/icon2.png" alt="">
+                        <h3>Пункт 2</h3>
+                        <p>Короткий опис.</p>
+                    </article>
+
+                    <article class="feature-item">
+                        <img src="img/icon3.png" alt="">
+                        <h3>Пункт 3</h3>
+                        <p>Короткий опис.</p>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025. Всі права захищені.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+.header {
+    background: #f4f4f4;
+    padding: 20px 0;
+}
+
+.nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    background: #dce7ff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    background: #4466ff;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Features */
+.features {
+    padding: 60px 0;
+}
+
+.features-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.feature-item {
+    width: 30%;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    background: #222;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
